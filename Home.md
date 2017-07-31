@@ -1,1 +1,1 @@
-# Welcome to the `gsoc17-convert-xul-to-html` wiki!
+# Welcome to the **Convert XUL to HTML** wiki!
