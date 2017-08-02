@@ -17,13 +17,21 @@ TB has not been using Babel or other modern build tools for providing modern fea
 ## Getting Started with project
 Please check out [README.md](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/blob/master/README.md) and feel free to open an issue if you get stuck. 
 
-## Docs for React components
+## React dialogs
 Most of the documentation is in form of inline comments in code files. Below are some pages which give an abstract overview of dialogs converted so far.
 1. [Calendar Properties Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Properties-Dialog)
 2. [Print Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Print-Dialog)
 3. [Calendar Alarm Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Alarm-Dialog)
 4. [Event Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Event-Dialog)
 5. [Task Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Task-Dialog)
+
+## CSS Themes
+For CSS, we have divided the css difference into respective [OS/Platform folder](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/tree/master/src/themes). Most of the CSS code might be same as CSS files that are already present in Thunderbird project but due to differences between HTML and XUL, it was necessary to create a separate theme structure. 
+
+Some XUL tags aren't supported in html5 and html5 also supports attribute minimization which sometimes results in some drastic style changes with older styles. [Firefox Toolkit themes](https://dxr.mozilla.org/comm-central/source/mozilla/toolkit/themes) is the source dir for all the toolkit browser styles and [Calendar CSS](https://dxr.mozilla.org/comm-central/source/calendar/lightning/themes) is specifically related to lightning skins. 
+
+## React Components
+Components that lie in this [global](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/tree/master/src/global) folder are the components that can be used in any dialogs. They are globally reusable. But the components that lie in respective dialog folder in [pages](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/tree/master/src/pages) are only dialog specific component. The difference between component in **container** and **component** folder is that former components uses redux state while later are just presentational components.
 
 ## Contact me
 **Arshad Khan**
