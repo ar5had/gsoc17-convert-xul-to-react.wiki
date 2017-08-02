@@ -31,7 +31,7 @@ For CSS, we have divided the css difference into respective [OS/Platform folder]
 Some XUL tags aren't supported in html5 and html5 also supports attribute minimization which sometimes results in some drastic style changes with older styles. [Firefox Toolkit themes](https://dxr.mozilla.org/comm-central/source/mozilla/toolkit/themes) is the source dir for all the toolkit browser styles and [Calendar CSS](https://dxr.mozilla.org/comm-central/source/calendar/lightning/themes) is specifically related to lightning skins. 
 
 ## React Components
-Components that lie in this [global](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/tree/master/src/global) folder are the components that can be used in any dialogs. They are globally reusable. But the components that lie in respective dialog folder in [pages](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/tree/master/src/pages) are only dialog specific component. The difference between component in **container** and **component** folder is that former components uses redux state while later are just presentational components.
+Components that lie in this [global](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/tree/master/src/global) folder are the components that can be used in any dialogs. They are globally reusable. But the components that lie in respective dialog folder in [pages](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/tree/master/src/pages) are only dialog specific component. The difference between component in **container** and **component** folder is that former uses redux state while later are just presentational components.
 
 ## Contact me
 **Arshad Khan**
