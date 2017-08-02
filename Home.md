@@ -20,13 +20,16 @@ Please check out [README.md](https://github.com/arshdkhn1/gsoc17-convert-xul-to-
 ## Docs for React components
 Most of the documentation is in form of inline comments in code files. Below are some pages which give an abstract overview of dialogs converted so far.
 1. [Calendar Properties Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Properties-Dialog)
-2. [Print Dialog}(https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Print-Dialog)
+2. [Print Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Print-Dialog)
 3. [Calendar Alarm Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Alarm-Dialog)
 4. [Event Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Event-Dialog)
 5. [Task Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Task-Dialog)
 
 ## Contact me
 **Arshad Khan**
-[Site](http://iamarshad.com) | [Github](https://github.com/arshdkhn1) | [Facebook](https://facebook.com/arshdkhn1) | [Twitter](https://twitter.com/arshdkhn1) | [LinkedIn](https://www.linkedin.com/in/arshdkhn1/) | [Medium](https://medium.com/@arshdkhn1) | [E-Mail](arshdkhn1@gmail.com)
+
+![Arshad](http://iamarshad.com/images/asd_small.gif)
+
+[Site](http://iamarshad.com) | [Github](https://github.com/arshdkhn1) | [Facebook](https://facebook.com/arshdkhn1) | [Twitter](https://twitter.com/arshdkhn1) | [LinkedIn](https://www.linkedin.com/in/arshdkhn1/) | [Medium](https://medium.com/@arshdkhn1) | [E-Mail](mailto:arshdkhn1@gmail.com)
 
  
