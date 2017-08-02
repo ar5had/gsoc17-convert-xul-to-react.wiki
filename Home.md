@@ -1,6 +1,6 @@
 # Welcome to the **Convert XUL to HTML** wiki!
 
-## Prologue
+## Introduction
 This project is supposed to start the modernisation of Thunderbird. Thunderbird has been using XUL(pronounced ZOOL commonly) for it UI, which is an old technology that was able to make UI rapidly. But now modern libraries and frameworks like React, Vue, Web Components etc. can be used to make such UI even faster. Firefox which is internally used by Thunderbird was also using XUL but it has started to migrate to HTML. Since Firefox and Thunderbird team are separate, Thunderbird has been lagging on technology modernization. 
 
 The goal of this project is to convert [lightning(calendar add-on for TB)](https://www.mozilla.org/en-US/projects/calendar/) dialogs into **equivalent React Components**. For more project info, check my [proposal](https://github.com/arshdkhn1/mozilla-lightning-gsoc-notes/blob/master/LightningProjectProposal-ConvertXULtoHTML.pdf).
