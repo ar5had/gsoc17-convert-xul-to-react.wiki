@@ -18,15 +18,15 @@ TB has not been using Babel or other modern build tools for providing modern fea
 Please check out [README.md](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/blob/master/README.md) and feel free to open an issue if you get stuck. 
 
 ## Docs for React components
-Most of the documentation is in form of inline comments in code files. Below are some pages which gives an abstract overview of dialogs converted so far.
-1. (Calendar Properties Dialog)[https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Properties-Dialog]
-2. (Print Dialog)[https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Print-Dialog]
-3. (Calendar Alarm Dialog)[https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Alarm-Dialog]
-4. (Event Dialog)[https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Event-Dialog]
-5. (Task Dialog)[https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Task-Dialog]
+Most of the documentation is in form of inline comments in code files. Below are some pages which give an abstract overview of dialogs converted so far.
+1. [Calendar Properties Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Properties-Dialog)
+2. [Print Dialog}(https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Print-Dialog)
+3. [Calendar Alarm Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Calendar-Alarm-Dialog)
+4. [Event Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Event-Dialog)
+5. [Task Dialog](https://github.com/arshdkhn1/gsoc17-convert-xul-to-html/wiki/Task-Dialog)
 
 ## Contact me
 **Arshad Khan**
-(Site)[http://iamarshad.com] | (Github)[https://github.com/arshdkhn1] | (Facebook)[https://facebook.com/arshdkhn1] | [Twitter](https://twitter.com/arshdkhn1) | (LinkedIn)[https://www.linkedin.com/in/arshdkhn1/] | (Medium)[https://medium.com/@arshdkhn1] | (E-Mail)[arshdkhn1@gmail.com]
+[Site](http://iamarshad.com) | [Github](https://github.com/arshdkhn1) | [Facebook](https://facebook.com/arshdkhn1) | [Twitter](https://twitter.com/arshdkhn1) | [LinkedIn](https://www.linkedin.com/in/arshdkhn1/) | [Medium](https://medium.com/@arshdkhn1) | [E-Mail](arshdkhn1@gmail.com)
 
  
